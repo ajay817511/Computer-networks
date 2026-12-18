@@ -5,7 +5,7 @@ client_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
 # Server IP address and port number
 HOST = "127.0.0.1"
-PORT = 5000
+PORT = 6000
 
 # Connect to DNS server
 client_socket.connect((HOST, PORT))
@@ -24,6 +24,3 @@ print("IP Address:", ip_address)
 
 # Close client connection
 client_socket.close()
-
-
-
